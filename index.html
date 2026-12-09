@@ -319,7 +319,7 @@ html.introlock,html.introlock body{overflow:hidden}
 <body>
 <div class="grain"></div>
 <div class="opening" id="opening" aria-hidden="true">
- <video id="introv" muted playsinline preload="auto" poster="media/intro.jpg"></video>
+ <video id="introv" muted playsinline preload="auto" poster="media/intro.jpg?v=2"></video>
  <div class="ivig"></div>
  <div class="itx"><div class="m">Munich · Editor · Motion · Web</div><h2>Andrei <em>Tufaru</em></h2></div>
  <button class="iskip m" id="iskip">Skip intro</button>
@@ -328,7 +328,7 @@ html.introlock,html.introlock body{overflow:hidden}
 <script>
 (function(){var seen=false;try{seen=sessionStorage.getItem('introSeen')}catch(e){}
  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
- if(seen||rm||location.hash){document.getElementById('opening').classList.add('gone')}else{document.documentElement.classList.add('introlock');document.getElementById('introv').src='media/intro.mp4'}})();
+ if(seen||rm||location.hash){document.getElementById('opening').classList.add('gone')}else{document.documentElement.classList.add('introlock');document.getElementById('introv').src='media/intro.mp4?v=2'}})();
 </script>
 <div class="cursor" id="cursor">Drag</div>
 
@@ -596,7 +596,7 @@ addEventListener('scroll',()=>{$('#nav').classList.toggle('solid',scrollY>innerH
 const NF=48,sec=$('#tear'),can=$('#tcan'),ctx=can.getContext('2d'),tx=$('#ttext'),trail=$('#trail'),num=$('#tnum'),F=T.map(()=>null);
 T.forEach((c,i)=>{const d=document.createElement('div');d.className='tch';d.innerHTML=`<div class="m">0${i+1} — ${c.l}</div><h2>${c.t}</h2><p>${c.p}</p>`;tx.appendChild(d);c.el=d;
  const b=document.createElement('button');b.innerHTML=`<span>${c.n}</span><i></i>`;b.setAttribute('aria-label',c.n);b.onclick=()=>{const tot=sec.offsetHeight-innerHeight;scrollTo({top:sec.offsetTop+tot*(i+.45)/T.length,behavior:'smooth'})};trail.appendChild(b);c.b=b});
-function load(i){if(i<0||i>=T.length||F[i])return;F[i]=[];for(let f=1;f<=NF;f++){const im=new Image();im.decoding='async';im.src=`media/tear/${T[i].k}/${String(f).padStart(2,'0')}.webp`;F[i].push(im)}}
+function load(i){if(i<0||i>=T.length||F[i])return;F[i]=[];for(let f=1;f<=NF;f++){const im=new Image();im.decoding='async';im.src=`media/tear/${T[i].k}/${String(f).padStart(2,'0')}.webp?v=2`;F[i].push(im)}}
 function frame(i,f){const a=F[i];if(!a)return null;for(let k=f;k>=0;k--){const im=a[k];if(im&&im.complete&&im.naturalWidth)return im}for(let k=f+1;k<NF;k++){const im=a[k];if(im&&im.complete&&im.naturalWidth)return im}return null}
 let cw=0,chh=0,dpr=1,mob=false;
 function size(){dpr=Math.min(2,devicePixelRatio||1);const r=can.getBoundingClientRect();cw=r.width;chh=r.height;can.width=Math.round(cw*dpr);can.height=Math.round(chh*dpr);mob=cw<700||cw/chh<1.05;last=-1}
