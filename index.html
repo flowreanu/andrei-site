@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Andrei Tufaru — Editor, motion designer & web developer</title>
-<meta name="claude:search" content="A personal portfolio site for a video editor, motion designer and web developer. Visitors drag through a 3D arc of video reels, browse an index of selected work, a commercial versioning case study, interactive live games and personal edits. Dark cinematic look with serif type over a misty landscape.">
+<meta name="claude:search" content="A personal portfolio site for a video editor, motion designer and web developer. Visitors drag through a 3D arc of video reels, browse an index of selected work, websites and web apps, interactive live games and personal edits. Dark cinematic look with serif type over a misty landscape.">
 <meta name="description" content="Mălin Andrei Tufaru — video editor, motion designer and web developer in Munich. Commercial versioning, music videos, websites and interactive TikTok LIVE games.">
 <meta property="og:title" content="Andrei Tufaru — Editor · Motion · Web">
 <meta property="og:description" content="Commercial spots versioned for international markets, music videos, websites and live shows your audience plays.">
@@ -125,12 +125,12 @@ nav.top.solid{background:linear-gradient(#0b0c10d9,#0b0c1000)}
 .tag{border:1px solid #16140f40;border-radius:20px;padding:4px 9px;width:max-content}
 
 /* COMMERCIAL */
-#commercial{background:#0d0d0f;color:#ecebe7;padding-bottom:120px;position:relative;overflow:hidden}
+#web{background:#0d0d0f;color:#ecebe7;padding-bottom:120px;position:relative;overflow:hidden}
 .shead{display:flex;justify-content:space-between;align-items:center;padding:96px var(--pad) 24px;border-bottom:1px solid #ffffff14}
 .c6{color:#ecebe78f}
 .intro{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;padding:60px var(--pad) 0}
-#commercial h2{font:400 clamp(52px,6vw,88px)/.92 var(--serif);letter-spacing:-.035em}
-#commercial h2 em{color:var(--gold)}
+#web h2{font:400 clamp(52px,6vw,88px)/.92 var(--serif);letter-spacing:-.035em}
+#web h2 em{color:var(--gold)}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff22;margin-top:18px}
 .facts div{padding:14px 14px 0 0}
 .facts b{display:block;font:400 clamp(28px,3vw,42px) var(--serif);margin-top:6px;font-weight:400}
@@ -142,10 +142,18 @@ nav.top.solid{background:linear-gradient(#0b0c10d9,#0b0c1000)}
 .tile .f{position:absolute;left:0;right:0;top:calc(100% + 8px);display:flex;justify-content:space-between;font:400 9.5px var(--mono);letter-spacing:.06em;color:#ecebe7a6}
 .master{outline:1.5px solid var(--gold);outline-offset:5px}
 .mk{position:absolute;font:500 9px var(--mono);letter-spacing:.08em;color:#0d0d0f;background:var(--gold);padding:4px 8px;border-radius:20px;text-transform:uppercase;z-index:3}
-.tl{display:flex;gap:2px;height:34px;margin:40px var(--pad) 0;position:relative}
-.tl i{flex:1;background:center/cover;opacity:.85;display:block}
-.tl .phd{position:absolute;top:-8px;bottom:-4px;width:1.5px;background:#ff5a3c;left:0;animation:ph 14s linear infinite}
-@keyframes ph{to{left:100%}}
+.wgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 22px;margin:60px var(--pad) 0}
+.wc{grid-column:span 2;display:block;min-width:0;color:inherit;text-decoration:none}
+.wc.big{grid-column:span 3}
+.wc .br{border-radius:10px;overflow:hidden;background:#17171a;box-shadow:0 40px 70px -30px #000,0 0 0 1px #ffffff1c;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.wc:hover .br{transform:translateY(-6px)}
+.wc .bar{display:flex;align-items:center;gap:6px;height:28px;padding:0 12px;background:#1f1f23;border-bottom:1px solid #ffffff12}
+.wc .bar i{width:8px;height:8px;border-radius:50%;background:#ffffff26;display:block}
+.wc .bar span{margin-left:10px;font:400 10px var(--mono);letter-spacing:.04em;color:#ecebe780;background:#00000040;border-radius:4px;padding:3px 10px;flex:1;max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wc .sh{aspect-ratio:16/10;background:#111 top center/cover}
+.wc .cp{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;gap:12px}
+.wc .cp b{display:block;font:400 26px/1.05 var(--serif);font-weight:400;margin-top:4px}
+.wc .go{font:400 10px var(--mono);letter-spacing:.08em;color:var(--gold);white-space:nowrap}
 .more{padding:110px var(--pad) 0}
 .more .hh{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #ffffff22;padding-bottom:16px}
 .more h3{font:400 clamp(40px,4.5vw,64px)/.95 var(--serif);letter-spacing:-.025em}
@@ -169,8 +177,8 @@ nav.top.solid{background:linear-gradient(#0b0c10d9,#0b0c1000)}
 #live h2 em{background:linear-gradient(90deg,#ff5fa2,#ffcf5a);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
 .livepill{display:inline-flex;align-items:center;gap:7px;background:#ff2d55;color:#fff;font:500 10px var(--mono);letter-spacing:.1em;padding:5px 9px;border-radius:4px}
 .phones{position:relative;z-index:4;height:560px;margin-top:40px}
-.phw{position:absolute;left:50%;top:0;width:1360px;height:100%;transform:translateX(-50%)}
-.ph{position:absolute;width:236px;height:420px;border-radius:30px;padding:7px;background:linear-gradient(160deg,#3a3446,#141219);box-shadow:0 50px 90px -20px #000,0 0 0 1px #ffffff1f;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.phw{position:absolute;left:50%;top:0;width:1400px;height:100%;transform:translateX(-50%)}
+.ph{position:absolute;width:212px;height:378px;border-radius:30px;padding:7px;background:linear-gradient(160deg,#3a3446,#141219);box-shadow:0 50px 90px -20px #000,0 0 0 1px #ffffff1f;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .ph:hover{transform:translateY(-10px) rotate(0deg)!important}
 .ph .s{width:100%;height:100%;border-radius:24px;overflow:hidden;position:relative;background:#111 top/cover}
 .ph .s video,.ph .s img{width:100%;height:100%;object-fit:cover;object-position:top}
@@ -241,6 +249,7 @@ footer h2 em{color:#e39a6b}
  .cgrid{grid-template-columns:repeat(3,1fr)}
  .pstage{height:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:40px}
  .ed{position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:auto;height:auto;aspect-ratio:9/16}
+ .wgrid{grid-template-columns:1fr 1fr}.wc,.wc.big{grid-column:span 1}
  .phones{height:auto;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:0 var(--pad) 70px;margin-top:30px}
  .phw{position:relative;left:auto;transform:none;width:max-content;display:flex;gap:18px;height:auto}
  .ph{position:relative!important;left:auto!important;top:auto!important;transform:none!important;scroll-snap-align:center;flex:none;width:210px;height:374px}
@@ -248,6 +257,7 @@ footer h2 em{color:#e39a6b}
  .fgrid{grid-template-columns:1fr}
 }
 @media (max-width:700px){
+ .wgrid{grid-template-columns:1fr;gap:34px}
  .rt .avail,.rt .m{display:none}
  .sider{display:none}
  .hfoot{grid-template-columns:1fr;gap:14px;bottom:22px}
@@ -334,7 +344,7 @@ html.introlock,html.introlock body{overflow:hidden}
 
 <nav class="top" id="nav">
  <a href="#reel" class="brand"><div class="badge">a</div><div><div class="nm">Andrei Tufaru</div><div class="sub m">Editor · Motion · Web</div></div></a>
- <div class="pill" id="pill"><a href="#reel" class="on">Reel</a><a href="#work">Index</a><a href="#commercial">Commercial</a><a href="#live">Live</a><a href="#personal">Personal</a><a href="#contact">Contact</a></div>
+ <div class="pill" id="pill"><a href="#reel" class="on">Reel</a><a href="#work">Index</a><a href="#web">Web</a><a href="#live">Live</a><a href="#personal">Personal</a><a href="#contact">Contact</a></div>
  <div class="rt"><span class="avail m"><i></i>Available for projects</span><a class="cta" href="#contact">Get in touch</a></div>
 </nav>
 
@@ -358,7 +368,7 @@ html.introlock,html.introlock body{overflow:hidden}
  <div class="title"><h1>Andrei <em>Tufaru</em></h1></div>
  <div class="hfoot">
   <button class="np" data-open='{"t":"video","src":"media/full_folclor.mp4","title":"Folclor — music video"}'><div class="th"></div><div style="text-align:left"><div class="m" style="font-size:9px;color:#f4efe699">Now playing</div><div style="font-size:13px;margin-top:2px">Folclor — Music video</div></div><div class="wave" id="wv"></div><span class="m" style="color:#f4efe699">01:14</span></button>
-  <p>Editor and motion designer. Commercial spots versioned for international markets, music videos, and live shows your audience plays.</p>
+  <p>Editor and motion designer. Commercial spots, music videos, websites — and live shows your audience plays.</p>
   <div class="hr"><div class="links"><a href="#personal"><i style="background:#ff0033">▶</i>YouTube Shorts</a><a href="#client"><i style="background:var(--paper);color:var(--ink)">▲</i>Full reels · Drive</a></div><div class="m scrollhint">Scroll to enter the reel ↓</div></div>
  </div>
 </section>
@@ -386,26 +396,15 @@ html.introlock,html.introlock body{overflow:hidden}
  </div>
 </section>
 
-<!-- COMMERCIAL -->
-<section id="commercial">
- <div class="shead"><div class="m c6">(02) — Commercial</div><div class="m c6">Case study</div><a class="m" href="#client">Client cuts ↓</a></div>
+<!-- WEB -->
+<section id="web">
+ <div class="shead"><div class="m c6">(02) — Web</div><div class="m c6">Websites &amp; apps</div><a class="m" href="#client">Client cuts ↓</a></div>
  <div class="intro">
-  <div class="reveal"><div class="m c6" style="margin-bottom:18px">glo™ Hyper X2 · Vuse GO — retail & digital</div><h2>One master.<br><em>Every market,</em> every frame.</h2></div>
-  <div class="reveal" style="padding-top:34px"><p style="font:300 16px/1.6 var(--sans);color:#ecebe7cc;max-width:520px">A hero spot, rebuilt for each country's language, legal copy and screen. I took the master After Effects project and delivered every version — cut-downs, aspect ratios, localised supers and end-frames — encoded and ready for broadcast, retail and social.</p>
-   <div class="facts"><div><span class="m c6">Role</span><b>Versioning</b></div><div><span class="m c6">Tools</span><b>AE · AME</b></div><div><span class="m c6">Formats</span><b>16:9 → 9:16</b></div></div></div>
+  <div class="reveal"><div class="m c6" style="margin-bottom:18px">Restaurants · cafés · creators · tools</div><h2>Sites that feel<br><em>like the place.</em></h2></div>
+  <div class="reveal" style="padding-top:34px"><p style="font:300 16px/1.6 var(--sans);color:#ecebe7cc;max-width:520px">Same eye as the edit, different medium. I design and code fast, single-purpose websites and web apps — a menu you want to order from, a café you want to sit in, a tool people actually open twice.</p>
+   <div class="facts"><div><span class="m c6">Role</span><b>Full build</b></div><div><span class="m c6">Stack</span><b>HTML · JS</b></div><div><span class="m c6">Live</span><b>5 sites</b></div></div></div>
  </div>
- <div class="board reveal" id="board">
-  <div class="tile master" style="left:0;top:20px;width:41%;height:330px;background-image:url(img/c_glo_2.jpg)"><video muted loop playsinline preload="none" data-auto src="media/l_glo_master.mp4" poster="media/l_glo_master.jpg"></video><span class="r">Master · 1920×1080</span><div class="f"><span>glo_X2_Campaign_master.aep</span><span>00:30</span></div></div>
-  <div class="tile v" style="left:45%;top:0;width:11%;height:300px"><video muted loop playsinline preload="none" data-auto src="media/l_glo_v.mp4" poster="media/l_glo_v.jpg"></video><span class="r">Vertical</span><div class="f"><span>glo · DE</span></div></div>
-  <div class="tile" style="left:58.5%;top:40px;width:16%;height:220px;background-image:url(img/c_glo_4_3.jpg)"><span class="r">Cut-down</span><div class="f"><span>glo · DE</span><span>00:15</span></div></div>
-  <div class="tile" style="left:77%;top:10px;width:23%;height:160px;background-image:url(img/c_glo_12.jpg)"><span class="r">CZ</span><div class="f"><span>glo · CZ retail</span><span>00:20</span></div></div>
-  <div class="tile" style="left:45%;top:350px;width:22%;height:170px;background-image:url(img/c_glo_17.jpg)"><span class="r">DE border</span><div class="f"><span>glo · DE border retail</span><span>00:30</span></div></div>
-  <div class="tile" style="left:69%;top:250px;width:17%;height:130px;background-image:url(img/c_vuse_9_1.jpg)"><span class="r">BG</span><div class="f"><span>Vuse GO · BG</span><span>00:16</span></div></div>
-  <div class="tile v" style="left:88%;top:220px;width:12%;height:300px"><video muted loop playsinline preload="none" data-auto src="media/l_vuse_v.mp4" poster="media/l_vuse_v.jpg"></video><span class="r">Vertical · BG</span><div class="f"><span>Vuse GO · BG</span></div></div>
-  <span class="mk" style="left:35%;top:-6px">● Supers localised</span>
-  <span class="mk" style="left:28%;top:420px;background:#ecebe7">Legal copy per market</span>
- </div>
- <div class="tl reveal" id="tl"><span class="phd"></span></div>
+ <div class="wgrid" id="wgrid"></div>
 
  <div class="more" id="client">
   <div class="hh reveal"><h3>Client <em>cuts.</em></h3><span class="m c6">Performance ads · UGC · VSL · Shorts</span></div>
@@ -422,18 +421,19 @@ html.introlock,html.introlock body{overflow:hidden}
  <div class="lttl">
   <div class="reveal"><div style="margin-bottom:20px;display:flex;gap:14px;align-items:center"><span class="livepill">● LIVE</span><span class="m" style="color:#efeaf58f">Interactive formats for TikTok LIVE</span></div>
    <h2>Viewers <em>become</em><br>players.</h2></div>
-  <p class="reveal" style="font:300 16px/1.6 var(--sans);color:#efeaf5cc;padding-bottom:12px">I design and code game shows that run inside a stream — chat answers, gifts change the game, likes crack eggs. Built in the browser, licensed to other streamers under the FlowZera Games label.</p>
+  <p class="reveal" style="font:300 16px/1.6 var(--sans);color:#efeaf5cc;padding-bottom:12px">I design and code game shows that run inside a stream — chat answers, gifts change the game, the last brain standing wins. Built in the browser, licensed to other streamers under the FlowZera Games label.</p>
  </div>
  <div class="phones"><div class="phw">
-  <div class="ph" style="left:56px;top:70px;transform:rotate(-6deg)"><div class="s" style="background-image:url(media/l_mr.jpg)"><video muted loop playsinline preload="none" data-auto src="media/l_mr.mp4" poster="media/l_mr.jpg"></video></div><div class="lbl"><b>Mind Rush</b><span class="m" style="color:#efeaf58f">Quiz show</span></div></div>
-  <div class="ph" style="left:340px;top:20px;transform:rotate(-2deg)"><div class="s" style="background-image:url(media/l_egg.jpg)"><video muted loop playsinline preload="none" data-auto src="media/l_egg.mp4" poster="media/l_egg.jpg"></video></div><div class="lbl"><b>The Egg</b><span class="m" style="color:#efeaf58f">Tap to hatch</span></div></div>
-  <div class="ph" style="left:624px;top:0"><div class="s"><img loading="lazy" src="img/bombrush-3-boom.jpg" alt="Bomb Rush gameplay"></div><div class="lbl"><b>Bomb Rush</b><span class="m" style="color:#efeaf58f">Word game</span></div></div>
-  <div class="ph" style="left:908px;top:30px;transform:rotate(3deg)"><div class="s"><img loading="lazy" src="img/02-round-start.jpg" alt="Finalists gameplay"></div><div class="lbl"><b>Finalists</b><span class="m" style="color:#efeaf58f">Football trivia</span></div></div>
-  <div class="ph" style="left:1192px;top:80px;transform:rotate(7deg)"><div class="s"><img loading="lazy" src="img/mr_12.jpg" alt="Mind Rush emoji round"></div><div class="lbl"><b>Speed rounds</b><span class="m" style="color:#efeaf58f">Mind Rush</span></div></div>
-  <div class="bub" style="left:236px;top:90px"><i style="background:linear-gradient(135deg,#ffb36b,#ff5f8a)"></i><small>maria_</small>Italy!! 🇮🇹</div>
-  <div class="bub" style="left:520px;top:20px;animation-delay:-1.5s"><i style="background:linear-gradient(135deg,#6be3ff,#6b7bff)"></i><small>dani.k</small>sent a Rose 🌹 ×5</div>
-  <div class="bub" style="left:790px;top:470px;animation-delay:-3s"><i style="background:linear-gradient(135deg,#b6ff6b,#2bc48a)"></i><small>alex_ro</small>ARMĂSAR 💣</div>
-  <div class="bub" style="left:1080px;top:40px;animation-delay:-2s"><i style="background:linear-gradient(135deg,#ffe36b,#ff9f2b)"></i><small>ionut</small>B is correct 🔥</div>
+  <div class="ph" style="left:14px;top:80px;transform:rotate(-6deg)"><div class="s" style="background-image:url(media/l_mr.jpg)"><video muted loop playsinline preload="none" data-auto src="media/l_mr.mp4" poster="media/l_mr.jpg"></video></div><div class="lbl"><b>Mind Rush</b><span class="m" style="color:#efeaf58f">Quiz show</span></div></div>
+  <div class="ph" style="left:250px;top:30px;transform:rotate(-3deg)"><div class="s"><img loading="lazy" src="img/g_wordrush.webp" alt="WordRush gameplay"></div><div class="lbl"><b>WordRush</b><span class="m" style="color:#efeaf58f">Word links</span></div></div>
+  <div class="ph" style="left:486px;top:0px;transform:rotate(-1deg)"><div class="s"><img loading="lazy" src="img/bombrush-3-boom.jpg" alt="Bomb Rush gameplay"></div><div class="lbl"><b>Bomb Rush</b><span class="m" style="color:#efeaf58f">Word game</span></div></div>
+  <div class="ph" style="left:722px;top:10px;transform:rotate(1deg)"><div class="s"><img loading="lazy" src="img/g_whoami.webp" alt="Who Am I gameplay"></div><div class="lbl"><b>Who Am I?</b><span class="m" style="color:#efeaf58f">Clue game</span></div></div>
+  <div class="ph" style="left:958px;top:40px;transform:rotate(3.5deg)"><div class="s"><img loading="lazy" src="img/g_royale.webp" alt="Trivia Royale lobby"></div><div class="lbl"><b>Trivia Royale</b><span class="m" style="color:#efeaf58f">Battle quiz</span></div></div>
+  <div class="ph" style="left:1194px;top:90px;transform:rotate(7deg)"><div class="s"><img loading="lazy" src="img/02-round-start.jpg" alt="Finalists gameplay"></div><div class="lbl"><b>Finalists</b><span class="m" style="color:#efeaf58f">Football trivia</span></div></div>
+  <div class="bub" style="left:168px;top:230px"><i style="background:linear-gradient(135deg,#ffb36b,#ff5f8a)"></i><small>maria_</small>torch 🔥</div>
+  <div class="bub" style="left:560px;top:-14px;animation-delay:-1.5s"><i style="background:linear-gradient(135deg,#6be3ff,#6b7bff)"></i><small>dani.k</small>sent a Rose 🌹 ×5</div>
+  <div class="bub" style="left:880px;top:250px;animation-delay:-3s"><i style="background:linear-gradient(135deg,#b6ff6b,#2bc48a)"></i><small>alex_ro</small>Dracula? 🧛</div>
+  <div class="bub" style="left:1080px;top:6px;animation-delay:-2s"><i style="background:linear-gradient(135deg,#ffe36b,#ff9f2b)"></i><small>ionut</small>join ⚔️</div>
  </div></div>
  <div class="lcta"><a class="btn" href="https://flowzera-games.livenow.page" target="_blank" rel="noopener">Explore FlowZera Games ↗</a></div>
 </section>
@@ -475,15 +475,15 @@ const YT=id=>({t:'yt',id}),DR=(id,wide)=>({t:'drive',id,wide}),VID=(src,title)=>
 const C=[
  {img:'media/l_folk_a.jpg',vid:'media/l_folk_a.mp4',pl:'Folclor',a:'Music video',b:'01:14',open:VID('media/full_folclor.mp4','Folclor — music video')},
  {img:'img/yt_fit.jpg',pl:'Fitness spot',a:'Short',src:'yt',open:YT('3QNk8hQ3p5o')},
- {img:'media/l_glo_v.jpg',vid:'media/l_glo_v.mp4',pl:'glo · DE',a:'Commercial',b:'00:30',go:'#commercial'},
+ {img:'img/g_royale.webp',pl:'Trivia Royale',a:'TikTok Live',b:'LIVE',live:1,go:'#live'},
  {img:'img/dr_ugc.jpg',pl:'UGC ad',a:'Captions',src:'dr',open:DR('1JrIlmpNTGA-_goXNtJ2HYnptNd655ZO6')},
- {img:'media/l_egg.jpg',vid:'media/l_egg.mp4',pl:'The Egg',a:'TikTok Live',b:'LIVE',live:1,open:VID('media/full_egg.mp4','The Egg — game promo')},
+ {img:'img/w_acasa.webp',pl:'Drum Acasă',a:'Web app',b:'WEB',go:'#web'},
  {img:'media/l_folk_c.jpg',vid:'media/l_folk_c.mp4',pl:'Folclor',a:'Close-up',b:'01:14',open:VID('media/full_folclor.mp4','Folclor — music video')},
  {img:'media/l_mr.jpg',vid:'media/l_mr.mp4',pl:'Mind Rush',a:'TikTok Live',b:'LIVE',live:1,open:VID('media/full_mindrush.mp4','Mind Rush — game promo')},
  {img:'img/yt_balea.jpg',pl:'Product review',a:'Short',src:'yt',open:YT('ifv2NaoycBU')},
  {img:'img/dr_vsl.jpg',pl:'VSL · Total Relief',a:'Ad',src:'dr',open:DR('1D7UZzKXlIhDmOQsuOoadsD3FsKxOTfZa')},
  {img:'img/dr_ai.jpg',pl:'Podcast hook',a:'Intro',src:'dr',open:DR('1qDenYtWBLi5N3SBTbT7Rle7uzf6YNGy7',1)},
- {img:'media/l_vuse_v.jpg',vid:'media/l_vuse_v.mp4',pl:'Vuse GO · BG',a:'Commercial',b:'00:16',go:'#commercial'},
+ {img:'img/g_whoami.webp',pl:'Who Am I?',a:'TikTok Live',b:'LIVE',live:1,go:'#live'},
 ];
 const arc=$('#arc'),reel=$('#reel'),N=C.length,cards=[];
 C.forEach((c,i)=>{const d=document.createElement('div');d.className='card'+(c.live?' live':'');d.style.backgroundImage=`url(${c.img})`;
@@ -518,15 +518,15 @@ const wv=$('#wv');for(let i=0;i<22;i++){const b=document.createElement('b');b.st
 /* ---------- INDEX ---------- */
 const P=[
  {t:'Folclor <em>— music video</em>',cat:'Personal',role:'Direction · Edit',y:'2026',vid:'media/l_folk_hero.mp4',poster:'media/l_folk_hero.jpg',capT:'Folclor <em>— for an unnamed land</em>',capM:'Music video · Concept · Edit · Grade',a:'Folclor — Sc. 07',strip:['fk_01','folk_25','fk_03','folk_38','fk_04','fk_02'],open:VID('media/full_folclor.mp4','Folclor — music video')},
- {t:'glo Hyper X2 <em>— DE / CZ retail</em>',cat:'Commercial',role:'Versioning',y:'',vid:'media/l_glo_master.mp4',poster:'media/l_glo_master.jpg',capT:'glo Hyper X2 <em>— versioning</em>',capM:'Commercial · After Effects · Media Encoder',a:'glo — Master',strip:['c_glo_2','c_glo_4_3','c_glo_6','c_glo_8_6','c_glo_12','c_glo_17'],go:'#commercial'},
- {t:'Vuse GO <em>— platform upgrade</em>',cat:'Commercial',role:'Motion · Edit',y:'',vid:'media/l_vuse_v.mp4',poster:'media/l_vuse_v.jpg',capT:'Vuse GO <em>— BG market</em>',capM:'Commercial · Versioning',a:'Vuse — BG',strip:['c_vuse_4_6','c_vuse_9_1','c_vuse_13_7'],go:'#commercial'},
+ {t:'Websites <em>— cafés, restaurants, creators</em>',cat:'Web',role:'Design · Code',y:'2026',img:'img/w_maethai.webp',capT:'Websites <em>— built to be visited</em>',capM:'Web · Design · Code',a:'Mae Thai — Munich',strip:['w_maethai.webp','w_coffee.webp','w_romanu.webp','w_crust.webp','w_acasa.webp'],go:'#web'},
+ {t:'Drum Acasă <em>— the cost of the road home</em>',cat:'Web',role:'Design · Code',y:'2026',img:'img/w_acasa.webp',capT:'Drum Acasă <em>— trip planner</em>',capM:'Web app · Routing · Fuel prices',a:'acasa.livenow.page',strip:['w_acasa.webp'],go:'#web'},
  {t:'Performance ads <em>— UGC & VSL</em>',cat:'Client',role:'Edit · Captions',y:'2026',img:'img/dr_ugc.jpg',capT:'Performance ads <em>— UGC, VSL, hooks</em>',capM:'Client work · Short-form',a:'UGC — Captions',strip:['dr_ugc','dr_vsl','dr_ai','yt_fit','yt_balea'],go:'#client'},
  {t:'Mind Rush <em>— a quiz show for TikTok LIVE</em>',cat:'Live',role:'Design · Code',y:'2026',vid:'media/l_mr.mp4',poster:'media/l_mr.jpg',capT:'Mind Rush <em>— live quiz</em>',capM:'Interactive · TikTok LIVE',a:'Mind Rush — Live',strip:['mr_8','mr_12'],go:'#live'},
- {t:'The Egg <em>— hatch it live</em>',cat:'Live',role:'Design · Code',y:'2026',vid:'media/l_egg.mp4',poster:'media/l_egg.jpg',capT:'The Egg <em>— tap to hatch</em>',capM:'Interactive · TikTok LIVE',a:'The Egg — Live',strip:['egg_10'],go:'#live'},
+ {t:'Live games <em>— Who Am I?, Trivia Royale</em>',cat:'Live',role:'Design · Code',y:'2026',img:'img/g_royale.webp',capT:'FlowZera Arcade <em>— six games, one chat</em>',capM:'Interactive · TikTok LIVE',a:'Trivia Royale — Lobby',strip:['g_wordrush.webp','g_whoami.webp','g_royale.webp','bombrush-3-boom','02-round-start'],go:'#live'},
 ];
 const idx=$('#idx'),sv=$('#stillv');
 P.forEach((p,i)=>{const r=document.createElement('div');r.className='row reveal'+(i==0?' on':'');
- r.innerHTML=`<span class="m">0${i+1}</span><div><div class="t">${p.t}</div><div class="strip"><div>${p.strip.map(s=>`<i style="background-image:url(img/${s}.jpg)"></i>`).join('')}</div></div></div><span class="m c9 hide">${p.role}</span><span class="m tag hide">${p.cat}</span><span class="m c9">${p.y||'↗'}</span>`;
+ r.innerHTML=`<span class="m">0${i+1}</span><div><div class="t">${p.t}</div><div class="strip"><div>${p.strip.map(s=>`<i style="background-image:url(img/${s.includes('.')?s:s+'.jpg'})"></i>`).join('')}</div></div></div><span class="m c9 hide">${p.role}</span><span class="m tag hide">${p.cat}</span><span class="m c9">${p.y||'↗'}</span>`;
  r.addEventListener('mouseenter',()=>sel(i));r.addEventListener('click',()=>{sel(i);if(p.open)openLB(p.open);else if(p.go)document.querySelector(p.go).scrollIntoView({behavior:'smooth'})});idx.appendChild(r)});
 let cur=0;function sel(i){if(i===cur)return;cur=i;const p=P[i];[...idx.children].forEach((r,k)=>r.classList.toggle('on',k===i));
  sv.style.opacity=0;setTimeout(()=>{if(p.vid){sv.poster=p.poster;sv.src=p.vid}else{sv.removeAttribute('src');sv.poster=p.img}sv.load();sv.play().catch(()=>{});sv.style.opacity=1},250);
@@ -535,7 +535,15 @@ sv.addEventListener('timeupdate',()=>{if(sv.duration){$('#prog').style.width=(sv
 $('#still').addEventListener('click',()=>{const p=P[cur];if(p.open)openLB(p.open);else if(p.go)document.querySelector(p.go).scrollIntoView({behavior:'smooth'})});$('#still').style.cursor='pointer';
 
 /* ---------- TIMELINE + CLIENT CUTS ---------- */
-const tl=$('#tl');['c_glo_2','c_glo_2','c_glo_4_3','c_glo_4_3','c_glo_6','c_glo_6','c_glo_8_6','c_glo_8_6','c_glo_12','c_glo_12','c_glo_17','c_glo_17','c_vuse_4_6','c_vuse_9_1','c_vuse_13_7','c_vuse_9_1','c_glo_4_3','c_glo_2'].forEach(f=>{const i=document.createElement('i');i.style.backgroundImage=`url(img/${f}.jpg)`;tl.appendChild(i)});
+const WS=[
+ {img:'w_maethai',u:'maethai.vercel.app',href:'https://maethai.vercel.app/',k:'Restaurant · Munich',t:'Mae Thai Garküche',big:1},
+ {img:'w_coffee',u:'businesstimecoffee.vercel.app',href:'https://businesstimecoffee.vercel.app/',k:'Café · Bacău',t:'Business Time Coffee',big:1},
+ {img:'w_acasa',u:'acasa.livenow.page',href:'https://acasa.livenow.page/',k:'Web app · Trip planner',t:'Drum Acasă'},
+ {img:'w_crust',u:'crustapp.vercel.app',href:'https://crustapp.vercel.app/',k:'Web app · 600+ recipes',t:'Crust'},
+ {img:'w_romanu',u:'romanu.pro',href:'https://romanu.pro/',k:'Creator hub · CS2 streamer',t:'Romanu'},
+];
+const wg=$('#wgrid');WS.forEach((w,i)=>{const a=document.createElement('a');a.className='wc reveal'+(w.big?' big':'');a.href=w.href;a.target='_blank';a.rel='noopener';a.style.transitionDelay=(i*.06)+'s';
+ a.innerHTML=`<div class="br"><div class="bar"><i></i><i></i><i></i><span>${w.u}</span></div><div class="sh" style="background-image:url(img/${w.img}.webp)"></div></div><div class="cp"><div><span class="m c6">${w.k}</span><b>${w.t}</b></div><span class="go">VISIT ↗</span></div>`;wg.appendChild(a)});
 const CC=[
  {img:'dr_ugc',k:'UGC ad · Captions',t:'Kitchen story',src:'dr',open:DR('1JrIlmpNTGA-_goXNtJ2HYnptNd655ZO6')},
  {img:'dr_vsl',k:'VSL · Captions',t:'Total Relief',src:'dr',open:DR('1D7UZzKXlIhDmOQsuOoadsD3FsKxOTfZa')},
@@ -551,12 +559,11 @@ const cg=$('#cgrid');CC.forEach((c,i)=>{const d=document.createElement('div');d.
 /* ---------- PERSONAL ---------- */
 const E=[
  {img:'media/l_folk_d.jpg',vid:'media/l_folk_d.mp4',k:'Music video',t:'Folclor',tag:'Film',open:VID('media/full_folclor.mp4','Folclor — music video')},
- {img:'media/l_egg.jpg',vid:'media/l_egg.mp4',k:'Game promo',t:'The Egg',tag:'TikTok',open:VID('media/full_egg.mp4','The Egg — game promo')},
  {img:'media/l_mr.jpg',vid:'media/l_mr.mp4',k:'Game promo',t:'Mind Rush',tag:'TikTok',open:VID('media/full_mindrush.mp4','Mind Rush — game promo')},
  {img:'img/pe_moon.jpg',k:'Music edit',t:'Talking to the Moon',tag:'YouTube',open:YT('VgtUI9HgaqM')},
  {img:'img/pe_ghost.jpg',k:'Character edit',t:'Simon “Ghost” Riley',tag:'YouTube',open:YT('1W5U1EB9fBY')},
 ];
-const pos=[[0,70,-4],[205,250,-1.5],[410,100,1.5],[615,280,3],[818,130,4]];const ps=$('#pstage');
+const pos=[[0,70,-4],[250,240,-1.5],[500,100,1.5],[750,260,3.5]];const ps=$('#pstage');
 E.forEach((e,i)=>{const p=pos[i];const d=document.createElement('div');d.className='ed';d.style.cssText=`left:${p[0]}px;top:${p[1]}px;transform:rotate(${p[2]}deg);background-image:url(${e.img})`;
  d.innerHTML=(e.vid?`<video muted loop playsinline preload="none" data-auto src="${e.vid}" poster="${e.img}"></video>`:'')+`<div class="top"><span class="chip">0${i+1}</span><span class="chip ${e.tag=='YouTube'?'r':''}">${e.tag=='YouTube'?'▶ YouTube ↗':e.tag}</span></div><div class="play">▶</div><div class="t"><span class="m" style="color:#efeae28f">${e.k}</span><b>${e.t}</b></div>`;
  d.addEventListener('click',()=>openLB(e.open));ps.appendChild(d)});
@@ -569,7 +576,7 @@ new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)sv.play().catc
 /* ---------- REVEAL + NAV ---------- */
 const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
-const secs=['reel','work','commercial','live','personal','contact'];
+const secs=['reel','work','web','live','personal','contact'];
 addEventListener('scroll',()=>{$('#nav').classList.toggle('solid',scrollY>innerHeight*.6);let a='reel';secs.forEach(s=>{const el=document.getElementById(s);if(el.getBoundingClientRect().top<innerHeight*.4)a=s});
  document.querySelectorAll('#pill a').forEach(l=>l.classList.toggle('on',l.getAttribute('href')=='#'+a))},{passive:true});
 
